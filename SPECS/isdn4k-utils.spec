@@ -6,7 +6,7 @@
 Summary: Utilities for configuring an ISDN subsystem
 Name: isdn4k-utils
 Version: 3.2
-Release: 92%{?dist}
+Release: 93%{?dist}
 License: GPLv2+ and GPL+ and MIT and BSD and zlib
 Group: Applications/System
 Url: http://www.isdn4linux.de/
@@ -396,6 +396,9 @@ echo "# config files" >> %{buildroot}/etc/ppp/ioptions
 
 
 %changelog
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 3.2-93
+- Mass rebuild 2013-12-27
+
 * Thu Apr 25 2013 Than Ngo <than@redhat.com> - 3.2-92
 - build with -fno-strict-aliasing
 
